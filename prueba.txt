@@ -1,1 +1,1 @@
-Te informo de la estructura de la empresa, ahora mismo contamos con estos empleados: Empleado1 (E001), Empleado2 (E002), Empleado3 (E003).
+Te informo de la estructura de la empresa, ahora mismo contamos con estos empleados: Juan (E001), Mateo (E002), Mike (E003).
